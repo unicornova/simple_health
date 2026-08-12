@@ -1,0 +1,5 @@
+question_id,pmid,title,original_fkgl,my_simplification_fkgl,gold_avg_fkgl
+13,11403753,Early cardioversion of atrial fibrillation facilitated by transesophageal echocardiography: short-term safety and impact on maintenance of sinus rhythm at 1 year,12.87,5.5,14.18
+13,18612186,"Antiarrhythmic effect of bisoprolol, a highly selective beta1-blocker, in patients with paroxysmal atrial fibrillation",13.28,6.09,12.96
+40,10845240,Compression therapy for venous leg ulcers,14.66,4.81,11.87
+40,21286870,Compression therapy for treatment of venous disease and limb swelling,15.83,5.38,12.86

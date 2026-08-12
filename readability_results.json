@@ -1,0 +1,70 @@
+[
+  {
+    "question_id": "13",
+    "pmid": "11403753",
+    "title": "Early cardioversion of atrial fibrillation facilitated by transesophageal echocardiography: short-term safety and impact on maintenance of sinus rhythm at 1 year",
+    "original": {
+      "fkgl": 12.87,
+      "reading_ease": 30.66
+    },
+    "gold_adaptations": {
+      "adaptation1": {
+        "fkgl": 14.18,
+        "reading_ease": 39.72
+      }
+    }
+  },
+  {
+    "question_id": "13",
+    "pmid": "18612186",
+    "title": "Antiarrhythmic effect of bisoprolol, a highly selective beta1-blocker, in patients with paroxysmal atrial fibrillation",
+    "original": {
+      "fkgl": 13.28,
+      "reading_ease": 31.69
+    },
+    "gold_adaptations": {
+      "adaptation1": {
+        "fkgl": 15.21,
+        "reading_ease": 31.93
+      },
+      "adaptation2": {
+        "fkgl": 10.7,
+        "reading_ease": 47.8
+      }
+    }
+  },
+  {
+    "question_id": "40",
+    "pmid": "10845240",
+    "title": "Compression therapy for venous leg ulcers",
+    "original": {
+      "fkgl": 14.66,
+      "reading_ease": 31.78
+    },
+    "gold_adaptations": {
+      "adaptation1": {
+        "fkgl": 13.13,
+        "reading_ease": 35.1
+      },
+      "adaptation2": {
+        "fkgl": 10.6,
+        "reading_ease": 51.56
+      }
+    }
+  },
+  {
+    "question_id": "40",
+    "pmid": "21286870",
+    "title": "Compression therapy for treatment of venous disease and limb swelling",
+    "original": {
+      "fkgl": 15.83,
+      "reading_ease": 13.89
+    },
+    "gold_adaptations": {
+      "adaptation1": {
+        "fkgl": 12.86,
+        "reading_ease": 26.57
+      }
+    }
+  }
+]
